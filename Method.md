@@ -6,7 +6,6 @@ It can be broken down in the following steps:
 4. In case of a draw between the bases' criterion, selection of the one with the max quality value.
  
 ### Workflow
-It is assumed that the UMI is placed at the beginning of each sequence. 
 The framework takes as input fastq files and generates new fastq files, containing the corrected sequences.
 The workflow consists of three main steps:
 1. Initial read correction of the sequences with the same UMI, using the previously described method.
@@ -18,4 +17,5 @@ The proposed method was developed into a framework, for three kind of libraries:
 - single end libraries, UMI in Read1.
 - paired end libraries, UMI in Read1.
 - paired end libraries, UMI in Read1 and Read2.
+
 Each case follows its own version of the previously described basic workflow. The differences lie in the sequence grouping and read separating for each case. All of them, though, implement the same proposed UMI correction method.   
