@@ -14,7 +14,7 @@ BiocManager::install(c("Biostrings", "ShortRead"))
 
 ### Installing
 
-The framework can be downloaded using git:
+The project can be downloaded using git:
 
 ```
 git clone https://github.com/mcmaniou/projectUMIs
