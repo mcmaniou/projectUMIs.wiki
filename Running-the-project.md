@@ -32,13 +32,13 @@ The proposed method was developed into a framework, for three kind of libraries:
 
 ### Inputs
 The main script has the following inputs:
-- ```pairedData```:
-- ```UMIlocation```:
-- ```UMIlength```:
-- ```sequenceLength```:
-- ```countsCutoff```:
-- ```UMIdistance```:
-- ```sequenceDistance```:
-- ```filepath1```:
-- ```filepath2```:
-- ```outputsFolder```:
+- ```pairedData```: boolean variable that indicates, whether data are paired ```T``` or single ```F```. 
+- ```UMIlocation```: variable that indicates, whether UMI is located only in Read1 ```R1``` or Read1 and Read2 ```R1 & R2```.
+- ```UMIlength```: the length of the UMI sequence.
+- ```sequenceLength```: the length of the read sequence. 
+- ```countsCutoff```: min read counts per UMI, for initial data cleaning.
+- ```UMIdistance```: max UMI distance for UMI merging.
+- ```sequenceDistance```: max sequence distance for UMI merging.
+- ```filepath1```: filepath of the Read1 input file. 
+- ```filepath2```: filepath of the Read2 input file.
+- ```outputsFolder```: name or filepath of the outputs folder.
