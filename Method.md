@@ -1,4 +1,4 @@
-The proposed method for read correction works at nucleotide level, and as a result it estimates the base of each nuclotide of the sequence individually. 
+The proposed method for read correction works at nucleotide level, and as a result it estimates the base of each nucleotide of the sequence individually. 
 It can be broken down in the following steps:
 1. Calculation of the frequency and the mean quality of each base.
 2. Setting of a criterion, defined by the mean of the two previously calculated values of each base.
