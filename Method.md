@@ -4,6 +4,7 @@ It can be broken down in the following steps:
 2. Setting of a criterion, defined by the mean of the two previously calculated values of each base.
 3. Selection of the base, which criterion has the max value.
 4. In case of a draw between the bases' criterion, selection of the one with the max quality value.
+5. Setting of the new quality, as the selected base's mean quality, as it was calculated in step 1.
  
 ### Workflow
 The framework takes as input fastq files and generates new fastq files, containing the corrected sequences.
