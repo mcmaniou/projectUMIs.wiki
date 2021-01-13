@@ -1,12 +1,12 @@
 The framework consists of three scripts:
-- UMIsProject.R 
-- casesWorkflows.R
-- functions.R
+- ```UMIsProject.R``` 
+- ```casesWorkflows.R```
+- ```functions.R```
 
 ### Inputs
-Before running the project, the user must set the appropriate input parameters in the UMIsProject.R script.
+Before running the project, the user must set the appropriate input parameters in the main script ```UMIsProject.R```.
 
-The main script has the following inputs:
+The later has the following inputs:
 - ```pairedData```: boolean variable that indicates, whether data are paired ```T``` or single ```F```. 
 - ```UMIlocation```: variable that indicates, whether UMI is located only in Read1 ```R1``` or Read1 and Read2 ```R1 & R2```.
 - ```UMIlength```: the length of the UMI sequence.
