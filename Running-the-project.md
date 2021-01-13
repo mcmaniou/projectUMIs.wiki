@@ -3,12 +3,20 @@ The framework consists of three scripts:
 - casesWorkflows.R
 - functions.R
 
-In order to run the project, use the following command:
-```
-source("UMIsproject.R")
-```
+### Inputs
+Before running the project, the user must set the appropriate input parameters in the UMIsProject.R script.
 
-By default the project runs using the sample input provided in the Datasets folder and its appropriate parameters. If you want to run your own data, change the input parameters in the UMIsProject.R script.
+The main script has the following inputs:
+- ```pairedData```: boolean variable that indicates, whether data are paired ```T``` or single ```F```. 
+- ```UMIlocation```: variable that indicates, whether UMI is located only in Read1 ```R1``` or Read1 and Read2 ```R1 & R2```.
+- ```UMIlength```: the length of the UMI sequence.
+- ```sequenceLength```: the length of the read sequence. 
+- ```countsCutoff```: min read counts per UMI, for initial data cleaning.
+- ```UMIdistance```: max UMI distance for UMI merging.
+- ```sequenceDistance```: max sequence distance for UMI merging.
+- ```filepath1```: filepath of the Read1 input file. 
+- ```filepath2```: filepath of the Read2 input file.
+- ```outputsFolder```: name or filepath of the outputs folder.
  
 The input data must be provided in fastq files and it is assumed that the UMI is placed at the beginning of each sequence e.g.
 ```
@@ -26,15 +34,8 @@ CCAGTCAGTCTAAACCCTCCCTCCCGTGATACCCGTCGATGAACAGGGATTGGGCGAGGGGCACTAGCCTGTGTGAGACG
 FFFGGGFFFFGGFGGGGGGFGGGFGFGFFFFFGGGGGFFEFFFGGGGFGEFEEEFEFFEEEGFFGFGFFGFGFFEEFFGEGEGGGEGGGEFGGFFFFFGFGGGGFFFFGFFGFFFFFFFEFFFEFFFFFFFFEFEEEEEFEEFEEFEEFEFFFFFFEEEEFEFEFEFFFFEEECEEEDDDDEDDDEEDDEEDDDDCDDDCC@;?C<;@:A=9;?@=?A;@>@=>A=@?A??A@?@;@@;
 ```
 
-### Inputs
-The main script has the following inputs:
-- ```pairedData```: boolean variable that indicates, whether data are paired ```T``` or single ```F```. 
-- ```UMIlocation```: variable that indicates, whether UMI is located only in Read1 ```R1``` or Read1 and Read2 ```R1 & R2```.
-- ```UMIlength```: the length of the UMI sequence.
-- ```sequenceLength```: the length of the read sequence. 
-- ```countsCutoff```: min read counts per UMI, for initial data cleaning.
-- ```UMIdistance```: max UMI distance for UMI merging.
-- ```sequenceDistance```: max sequence distance for UMI merging.
-- ```filepath1```: filepath of the Read1 input file. 
-- ```filepath2```: filepath of the Read2 input file.
-- ```outputsFolder```: name or filepath of the outputs folder.
+### Running the project
+In order to run the project, use the following command:
+```
+source("UMIsproject.R")
+```
