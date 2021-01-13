@@ -1,7 +1,7 @@
 The framework consists of three scripts:
-- ```UMIsProject.R``` 
-- ```casesWorkflows.R```
-- ```functions.R```
+- ```UMIsProject.R```: main script. 
+- ```casesWorkflows.R```: includes functions called by the main script.
+- ```functions.R```: includes functions called by the main script.
 
 ### Inputs
 Before running the project, the user must set the appropriate input parameters in the main script ```UMIsProject.R```.
@@ -33,6 +33,17 @@ CCAGTCAGTCTAAACCCTCCCTCCCGTGATACCCGTCGATGAACAGGGATTGGGCGAGGGGCACTAGCCTGTGTGAGACG
 +
 FFFGGGFFFFGGFGGGGGGFGGGFGFGFFFFFGGGGGFFEFFFGGGGFGEFEEEFEFFEEEGFFGFGFFGFGFFEEFFGEGEGGGEGGGEFGGFFFFFGFGGGGFFFFGFFGFFFFFFFEFFFEFFFFFFFFEFEEEEEFEEFEEFEEFEFFFFFFEEEEFEFEFEFFFFEEECEEEDDDDEDDDEEDDEEDDDDCDDDCC@;?C<;@:A=9;?@=?A;@>@=>A=@?A??A@?@;@@;
 ```
+
+The framework also produces a ```summary_table.csv``` with all the information of the output fastq files and extra information, that can help return from the output sequences to their corresponding input sequences. It is organized in a table, in which each row is an output sequence, with the following columns:
+- ```UMI```
+- ```UMIs``` 
+- ```counts``` 
+- ```read1``` 
+- ```quality1``` 
+- ```read2``` 
+- ```quality2```
+- ```ID1``` 
+- ```ID2``` 
 
 ### Running the project
 In order to run the project, use the following command:
