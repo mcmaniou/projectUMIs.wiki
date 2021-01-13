@@ -26,6 +26,13 @@ GTAAAACGACGGCCAGTCTCTCACTTCAATCCTTACCATCAAGTCCGTAGAGAAAGAAGACATGGCCGTTTACTACTGTG
 AB33ADFBBDBBGAEGGGGFGGHHHHF55FEEGHHHHGHHB3AGHGGEGGFHGAGHHHGFGHHHGAFEEFCGHHHHHHGHHEHF?EGGGHHGGE?/0FFGHHHHHEHGGHHHHHHHHHGGHHHHHHHFGHFBFHHCGHHHBDGHHBFD?FGHHHFFHHGHEHFBGHHHGHHDDHGDHGEDCGF0C0:GF::CF00;.9F.FG0FFFF.0;FF@-;=9-9//:9//:/:/9///.9////////////.../
 ```
 
+### Running the project
+In order to run the project, use the following command:
+```
+source("UMIsProject.R")
+```
+
+### Outputs
 The output data are stored also in fastq files, named the same as the input files with an added ```_corrected``` suffix and the name of the folder can be provided by the user. The files contain the corrected sequences (without the UMI) and their quality. It is worth mentioning that the new sequence ID is constructed by combining the ID of one of the input sequences, that has that same UMI, and the UMI itself e.g.
 ```
 @M03403:12:000000000-CNPJD:1:1101:17452:1456 1:N:0:CCCTCATC+CTGTCGCT GTAAAACGACGG
@@ -44,9 +51,3 @@ The framework also produces a ```summary_table.csv``` with all the information o
 - ```quality2```
 - ```ID1``` 
 - ```ID2``` 
-
-### Running the project
-In order to run the project, use the following command:
-```
-source("UMIsProject.R")
-```
