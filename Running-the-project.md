@@ -37,5 +37,5 @@ FFFGGGFFFFGGFGGGGGGFGGGFGFGFFFFFGGGGGFFEFFFGGGGFGEFEEEFEFFEEEGFFGFGFFGFGFFEEFFGE
 ### Running the project
 In order to run the project, use the following command:
 ```
-source("UMIsproject.R")
+source("UMIsProject.R")
 ```
