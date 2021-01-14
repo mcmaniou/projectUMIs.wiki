@@ -14,8 +14,7 @@ The later has the following inputs:
 - ```countsCutoff```: min read counts per UMI, for initial data cleaning.
 - ```UMIdistance```: max UMI distance for UMI merging.
 - ```sequenceDistance```: max sequence distance for UMI merging.
-- ```filepath1```: filepath of the Read1 input file. 
-- ```filepath2```: filepath of the Read2 input file.
+- ```inputsFolder```: name or filepath of the inputs folder. 
 - ```outputsFolder```: name or filepath of the outputs folder.
  
 The input data must be provided in fastq files and it is assumed that the UMI is placed at the beginning of each sequence e.g.
