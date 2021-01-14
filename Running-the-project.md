@@ -50,7 +50,7 @@ The framework also produces a ```summary_table.csv``` with all the information o
 - ```read2```: the read2 of the corrected sequence.* 
 - ```quality2```: the corresponding quality of the read2 of the corrected sequence.*
 - ```ID1```: the new ID of the read1 of the corrected sequence. 
-- ```ID2```: the new ID of the read1 of the corrected sequence.*
+- ```ID2```: the new ID of the read2 of the corrected sequence.*
 
 \* these columns exist only in case of paired end libraries
 
