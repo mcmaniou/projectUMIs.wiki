@@ -51,7 +51,8 @@ The framework also produces a ```summary_table.csv``` with all the information o
 - ```quality2```: the corresponding quality of the read2 of the corrected sequence.*
 - ```ID1```: the new ID of the read1 of the corrected sequence. 
 - ```ID2```: the new ID of the read1 of the corrected sequence.*
-\\* these columns exist only in case of paired end libraries
+
+\* these columns exist only in case of paired end libraries
 
 An example of the table is provided below:
 | UMI | UMIs | counts | read1 | quality1 | read2 | quality2 | ID1 | ID2 |
