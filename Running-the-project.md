@@ -15,7 +15,7 @@ The later has the following inputs:
 - ```UMIdistance```: max UMI distance for UMI merging.
 - ```sequenceDistance```: max sequence distance for UMI merging.
 - ```inputsFolder```: name or filepath of the inputs folder. 
-- ```outputsFolder```: name or filepath of the outputs folder.
+- ```outputsFolder```: name or filepath of the outputs folder, default value is ```UMIc_output```.
  
 The input data must be provided in fastq files and it is assumed that the UMI is placed at the beginning of each sequence e.g.
 ```
@@ -24,6 +24,7 @@ GTAAAACGACGGCCAGTCTCTCACTTCAATCCTTACCATCAAGTCCGTAGAGAAAGAAGACATGGCCGTTTACTACTGTG
 +
 AB33ADFBBDBBGAEGGGGFGGHHHHF55FEEGHHHHGHHB3AGHGGEGGFHGAGHHHGFGHHHGAFEEFCGHHHHHHGHHEHF?EGGGHHGGE?/0FFGHHHHHEHGGHHHHHHHHHGGHHHHHHHFGHFBFHHCGHHHBDGHHBFD?FGHHHFFHHGHEHFBGHHHGHHDDHGDHGEDCGF0C0:GF::CF00;.9F.FG0FFFF.0;FF@-;=9-9//:9//:/:/9///.9////////////.../
 ```
+The library preparation step of the input files must be genarated using the same protocol and fulfil the same input parameters described above.
 
 ### Running the project
 In order to run the project, use the following command:
@@ -40,7 +41,7 @@ CCAGTCAGTCTAAACCCTCCCTCCCGTGATACCCGTCGATGAACAGGGATTGGGCGAGGGGCACTAGCCTGTGTGAGACG
 FFFGGGFFFFGGFGGGGGGFGGGFGFGFFFFFGGGGGFFEFFFGGGGFGEFEEEFEFFEEEGFFGFGFFGFGFFEEFFGEGEGGGEGGGEFGGFFFFFGFGGGGFFFFGFFGFFFFFFFEFFFEFFFFFFFFEFEEEEEFEEFEEFEEFEFFFFFFEEEEFEFEFEFFFFEEECEEEDDDDEDDDEEDDEEDDDDCDDDCC@;?C<;@:A=9;?@=?A;@>@=>A=@?A??A@?@;@@;
 ```
 
-The framework also produces a ```summary_table.csv``` with all the information of the output fastq files and extra information, that can help return from the output sequences to their corresponding input sequences. It is organized in a table, in which each row is an output sequence, with the following columns:
+The framework also produces a csv file with all the information of the output fastq files and extra information, that can help return from the output sequences to their corresponding input sequences. The file is named the same as the Read1 fastq file with an added ```_summary_table``` suffix. It is organized in a table, in which each row is an output sequence, with the following columns:
 - ```UMI```: the new UMI of the sequence. 
 - ```UMIs```: the merged UMIs that produced the sequence, multiple values are separated with "|".  
 - ```counts```: the read counts of the merged UMIs, multiple values are separated with "|". 
