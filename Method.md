@@ -14,7 +14,7 @@ In the case of:
 ### Workflow
 The framework takes as input fastq files and generates new fastq files, containing the corrected sequences. 
 
-The first phase includes the automated process of reading fastq files at a working directory. The input files can belong to different experiments, but must belong to the same library and fulfil the same input parameters described at page [Running the project](https://github.com/mcmaniou/projectUMIs/wiki/Running-the-project). 
+The first phase includes the automated process of reading fastq files at a working directory. The library preparation step of the input files must be genarated using the same protocol and fulfil the same input parameters described at page [Running the project](https://github.com/mcmaniou/projectUMIs/wiki/Running-the-project). 
 
 For each experiment (set of fastq files), the workflow consists of four main steps: 
 1. Data cleaning, by keeping the UMIs that fulfil the condition of a minimum reads per UMI, set by the user.
